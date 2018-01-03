@@ -6,7 +6,7 @@ Implementing a restaurant finder. The application has two categories of users:
  2. Clients (Restauranteur)
  
  
-1. For Basic Users
+ For Basic Users
 
 Implementing an app that:
 
@@ -31,7 +31,7 @@ Restaurants will have a
 * Phone number   
 * Reviews
 
-2. For Clients
+For Clients
 
 * Sign up or login to register their restaurant with the application
 * Sign out
