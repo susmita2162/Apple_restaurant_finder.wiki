@@ -58,7 +58,7 @@ For each location, around 30 restaurants are taken as example data
 
 Zomato, TripAdvisor and AroundMe
 
-![UI_image](Apple_restaurant_finder/IMG_20180103_162147.jpg)
+[[Apple_restaurant_finder/IMG_20180103_162147.jpg]]
 
  	 	 
 
